@@ -1,0 +1,10 @@
+pymupdf
+pandas
+tqdm
+transformers
+sentence-transformers
+chromadb
+rank_bm25
+ollama
+streamlit
+pytest

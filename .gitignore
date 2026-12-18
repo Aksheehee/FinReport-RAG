@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+data/chroma/
+data/eval/results.md
+data/eval/answers_results.csv

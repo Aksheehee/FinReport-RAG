@@ -1,0 +1,6 @@
+id,company,year,question,gold_pages,gold_answer,type
+101,infosys,FY25,What was the attrition rate for permanent employees in FY25,135,14.1,numeric
+102,tcs,FY25,What was the attrition rate for permanent employees in FY25,66,13.3,numeric
+103,wipro,FY25,What was the attrition rate for permanent employees in FY25,468,14.81,numeric
+104,hcltech,FY25,What was the attrition rate for permanent employees in FY25,188,12.99,numeric
+105,tm,FY25,What was the attrition rate for permanent employees in FY25,319,11.8,numeric

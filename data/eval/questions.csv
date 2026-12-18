@@ -1,0 +1,40 @@
+id,company,year,question,gold_pages,gold_answer,type
+1,infosys,FY25,How many permanent employees did the company have at the end of FY25 (BRSR),134,323578,numeric
+2,infosys,FY25,What was the total turnover rate for permanent employees in FY25 (BRSR),135,14.1,numeric
+3,infosys,FY25,What was the total energy consumed in GJ in FY25,161,850434,numeric
+4,infosys,FY25,What were the total Scope 1 emissions in FY25,164,8745,numeric
+5,infosys,FY25,What was the consolidated revenue from operations in FY25,276,162990,numeric
+6,infosys,FY25,What are the main cybersecurity risks the company reports,125;138,,text
+7,tcs,FY25,How many permanent employees did the company have at the end of FY25 (BRSR),66,607979,numeric
+8,tcs,FY25,What was the total turnover rate for permanent employees in FY25 (BRSR),66,13.3,numeric
+9,tcs,FY25,What was the total energy consumed in Megajoules (MJ) in FY25,76,1940926732,numeric
+10,tcs,FY25,What were the total Scope 1 emissions in FY25,77,20494.8,numeric
+11,tcs,FY25,What was the consolidated revenue from operations in FY25,91,255324,numeric
+12,tcs,FY25,What are the main cybersecurity risks the company reports,47,,text
+13,wipro,FY25,How many permanent employees did the company have at the end of FY25 (BRSR),468,225306,numeric
+14,wipro,FY25,What was the total turnover rate for permanent employees in FY25 (BRSR),468,14.81,numeric
+15,wipro,FY25,What was the total energy consumed in Megajoules (MJ) in FY25,492,756175527.8,numeric
+16,wipro,FY25,What were the total Scope 1 emissions in FY25,495,8046,numeric
+17,wipro,FY25,What was the consolidated revenue from operations in FY25,379,904876,numeric
+18,wipro,FY25,What are the main cybersecurity risks the company reports,88,,text
+19,hcltech,FY25,How many permanent employees did the company have at the end of FY25 (BRSR),187,223420,numeric
+20,hcltech,FY25,What was the total turnover rate for permanent employees in FY25 (BRSR),188,12.99,numeric
+21,hcltech,FY25,What was the total energy consumed in GJ in FY25,229,940692.98,numeric
+22,hcltech,FY25,What were the total Scope 1 emissions in FY25,231;248,12900.5,numeric
+23,hcltech,FY25,What was the consolidated revenue from operations in FY25,337,117055,numeric
+24,hcltech,FY25,What are the main cybersecurity risks the company reports,100;198,,text
+25,tm,FY25,How many permanent employees did the company have at the end of FY25 (BRSR),318,131444,numeric
+26,tm,FY25,What was the total turnover rate for permanent employees in FY25 (BRSR),319,11.8,numeric
+27,tm,FY25,What was the total energy consumed in GJ in FY25,342,539677,numeric
+28,tm,FY25,What were the total Scope 1 emissions in FY25,344;357,12435,numeric
+29,tm,FY25,What was the consolidated revenue from operations in FY25,551,529883,numeric
+30,tm,FY25,What are the main cybersecurity risks the company reports,61;320;407,,text
+31,infosys,FY25,How much energy from renewable sources did Infosys consume in fiscal 2025 in GJ,161,585702,numeric
+32,infosys,FY24,How many permanent employees did the company have at the end of FY24 (BRSR),132,317240,numeric
+33,infosys,FY24,What was the total turnover rate for permanent employees in FY24 (BRSR),133,12.6,numeric
+34,tcs,FY24,How many permanent employees did the company have at the end of FY24 (BRSR),128,601546,numeric
+35,tcs,FY24,What was the total turnover rate for permanent employees in FY24 (BRSR),129,12.5,numeric
+36,wipro,FY24,How many permanent employees did the company have at the end of FY24 (BRSR),434,225381,numeric
+37,wipro,FY24,What was the total turnover rate for permanent employees in FY24 (BRSR),434,13.95,numeric
+38,tm,FY24,How many permanent employees did the company have at the end of FY24 (BRSR),248,119911,numeric
+39,tm,FY24,What was the total turnover rate for permanent employees in FY24 (BRSR),249,10.0,numeric
